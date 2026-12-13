@@ -84,3 +84,7 @@ This is deliberately more conservative than treating two BSSIDs from the same AP
 ## Origin
 
 The underlying measurements originated from a wireless networking exercise completed while studying **FIT1047 Introduction to Computer Systems, Networks and Security** at Monash University. This repository contains only a post-course reimplementation and sanitised derivative data.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).
