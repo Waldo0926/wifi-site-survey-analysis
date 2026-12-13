@@ -5,7 +5,7 @@
 [![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 
-[English](README.md)
+[English](README.md) · **中文**
 
 这是一个在课程结束后重新整理的、适合公开展示的 WLAN 分析项目，涵盖 **RSSI、信道观察、按物理 AP 去重的漫游重叠分析，以及可复现的 Python 可视化**。
 
@@ -59,3 +59,7 @@ python -m unittest discover -s tests -v
 ## 来源说明
 
 底层测量数据最初来自 Monash University 的 **FIT1047 Introduction to Computer Systems, Networks and Security** 无线网络练习。本仓库仅保留课程结束后的重新实现和匿名化衍生数据。
+
+## 许可证
+
+MIT License，详见 [`LICENSE`](LICENSE)。
